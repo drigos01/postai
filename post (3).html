@@ -1,0 +1,60 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POSTAí — Publicar no TikTok</title><style>body{font-family:system-ui,sans-serif;background:#0f0f12;color:#f5f5f7;margin:0;padding:24px}
+.card{max-width:560px;margin:auto;background:#1b1b21;border:1px solid #333;border-radius:20px;padding:24px}
+h1{font-size:24px;margin:0 0 4px}.sub{color:#aaa;margin:0 0 20px}
+label{display:block;font-weight:650;margin:18px 0 8px}
+select,textarea,input[type=file]{width:100%;box-sizing:border-box;background:#111;border:1px solid #444;color:#fff;border-radius:12px;padding:13px;font-size:16px}
+video{width:100%;max-height:420px;background:#000;border-radius:12px;margin-top:12px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 0;border-bottom:1px solid #2c2c34}
+.note{color:#aaa;font-size:14px;line-height:1.5}
+button{width:100%;margin-top:22px;border:0;border-radius:14px;padding:16px;font-size:17px;font-weight:750;background:#fe2c55;color:white}
+button:disabled{background:#444;color:#aaa}
+.avatar{width:44px;height:44px;border-radius:50%;vertical-align:middle;margin-right:10px;background:#fe2c55}
+nav{max-width:560px;margin:16px auto 0;text-align:center;color:#aaa}nav a{color:#aaa}</style></head>
+<body><main class="card">
+<h1>Publicar no TikTok</h1>
+<p class="sub"><span class="avatar" style="display:inline-block;text-align:center;line-height:44px;font-weight:800">♪</span><strong>Conta conectada</strong> — o nome de exibição e o @ da sua conta do TikTok aparecem aqui ao conectar.</p>
+<label for="video">Vídeo</label>
+<input type="file" id="video" accept="video/*">
+<video id="previa" controls hidden></video>
+<label for="legenda">Legenda</label>
+<textarea id="legenda" rows="3" maxlength="2200" placeholder="Escreva a legenda do seu vídeo, com hashtags se quiser"></textarea>
+<label for="privacidade">Quem pode assistir</label>
+<select id="privacidade"><option value="" selected>Selecione a privacidade</option>
+<option value="PUBLIC_TO_EVERYONE">Público</option><option value="MUTUAL_FOLLOW_FRIENDS">Amigos</option>
+<option value="SELF_ONLY" id="opcao-privado">Só eu</option></select>
+<label>Interações</label>
+<div class="row"><span>Permitir comentários</span><input type="checkbox" id="comentarios"></div>
+<div class="row"><span>Permitir Duet</span><input type="checkbox" id="duet"></div>
+<div class="row"><span>Permitir Stitch</span><input type="checkbox" id="stitch"></div>
+<label>Conteúdo comercial</label>
+<div class="row"><span>Este vídeo promove você, uma marca, produto ou serviço</span><input type="checkbox" id="comercial"></div>
+<div id="comercial-opcoes" hidden>
+<div class="row"><span>Sua marca — você promove você ou seu negócio</span><input type="checkbox" id="sua-marca"></div>
+<div class="row"><span>Conteúdo de marca — você promove outra marca ou terceiro</span><input type="checkbox" id="marca-terceiro"></div>
+<p class="note" id="comercial-aviso"></p></div>
+<p class="note" id="declaracao">Ao publicar, você concorda com a Confirmação de Uso de Música do TikTok.</p>
+<p class="note">Depois de publicar, o vídeo pode levar alguns minutos para processar e aparecer no seu perfil.</p>
+<button id="publicar" disabled>Publicar</button>
+</main>
+<nav><a href="index.html">Início</a> · <a href="terms.html">Termos</a> · <a href="privacy.html">Privacidade</a></nav>
+<script>
+const p=document.getElementById('privacidade'),b=document.getElementById('publicar'),
+v=document.getElementById('video'),previa=document.getElementById('previa'),
+c=document.getElementById('comercial'),op=document.getElementById('comercial-opcoes'),
+sm=document.getElementById('sua-marca'),mt=document.getElementById('marca-terceiro'),
+av=document.getElementById('comercial-aviso'),dec=document.getElementById('declaracao'),
+priv=document.getElementById('opcao-privado');
+function atualizar(){op.hidden=!c.checked;
+av.textContent=!c.checked?'':mt.checked?"Seu vídeo será rotulado como 'Parceria paga'."+(p.value==='SELF_ONLY'?' Conteúdo de marca não pode ser privado.':''):sm.checked?"Seu vídeo será rotulado como 'Conteúdo promocional'.":'Indique se promove você, um terceiro ou os dois.';
+priv.disabled=c.checked&&mt.checked;
+dec.textContent=(c.checked&&mt.checked)
+?'Ao publicar, você concorda com a Política de Conteúdo de Marca e com a Confirmação de Uso de Música do TikTok.'
+:'Ao publicar, você concorda com a Confirmação de Uso de Música do TikTok.';
+b.disabled=!v.files.length||!p.value||(c.checked&&!sm.checked&&!mt.checked)||(mt.checked&&p.value==='SELF_ONLY');}
+[p,c,sm,mt].forEach(e=>e.addEventListener('change',atualizar));
+v.addEventListener('change',()=>{if(v.files.length){previa.src=URL.createObjectURL(v.files[0]);previa.hidden=false;}atualizar();});
+atualizar();
+b.addEventListener('click',()=>{alert('Conecte sua conta do TikTok no POSTAí para concluir a publicação com as opções escolhidas.');});
+</script></body></html>
