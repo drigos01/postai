@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>POSTAí — publique seus vídeos no TikTok pelo painel web</title>
+<meta name="description" content="O POSTAí é um serviço web para criadores conectarem a conta do TikTok e publicarem vídeos com legenda, privacidade e opções de interação escolhidas por eles.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;line-height:1.65;color:#16161a;background:#fff}
+a{color:#d81f43}
+header.site{border-bottom:1px solid #eee;background:#fff;position:sticky;top:0}
+.bar{max-width:980px;margin:auto;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#16161a;font-weight:800;font-size:24px}
+.brand img{width:52px;height:52px;border-radius:12px;display:block}
+nav.top{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
+nav.top a{color:#333;text-decoration:none;font-weight:600}
+main{max-width:980px;margin:auto;padding:28px 20px 10px}
+.hero{display:flex;gap:26px;align-items:center;flex-wrap:wrap;padding:26px 0 10px}
+.hero img.logo{width:128px;height:128px;border-radius:26px;display:block}
+.hero h1{font-size:42px;line-height:1.12;margin:0 0 12px}
+.hero p{font-size:19px;color:#444;max-width:640px;margin:0}
+.btn{display:inline-block;background:#fe2c55;color:#fff!important;padding:14px 26px;border-radius:10px;text-decoration:none;font-weight:700;margin-top:22px}
+.btn.secondary{background:#16161a}
+section{padding:26px 0;border-top:1px solid #f0f0f0;margin-top:26px}
+h2{font-size:28px;margin:0 0 14px}
+h3{font-size:19px;margin:20px 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px}
+.card{border:1px solid #ececec;border-radius:16px;padding:18px;background:#fafafa}
+.card h3{margin-top:0}
+ol.steps li{margin:10px 0}
+details{border:1px solid #ececec;border-radius:12px;padding:14px 16px;margin:10px 0;background:#fafafa}
+summary{font-weight:700;cursor:pointer}
+footer{border-top:1px solid #eee;margin-top:36px}
+.foot{max-width:980px;margin:auto;padding:24px 20px 36px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;color:#555}
+.foot img{width:40px;height:40px;border-radius:9px}
+.foot nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="icon.png" alt="Ícone do POSTAí">POSTAí</a>
+    <nav class="top" aria-label="Navegação principal">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#seguranca">Segurança</a>
+      <a href="#perguntas">Perguntas frequentes</a>
+      <a href="post.html">Publicar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <img class="logo" src="icon.png" alt="Ícone do POSTAí">
+    <div>
+      <h1>Publique seus vídeos no TikTok a partir de um painel web</h1>
+      <p>O POSTAí é um serviço web para criadores de conteúdo. Qualquer criador pode acessar o site, conectar a própria conta do TikTok pelo login oficial e publicar os próprios vídeos escolhendo legenda, privacidade e opções de interação.</p>
+      <a class="btn" href="post.html">Conectar e publicar</a>
+      <a class="btn secondary" href="#como-funciona">Ver como funciona</a>
+    </div>
+  </div>
+
+  <section id="o-que-e">
+    <h2>O que é o POSTAí</h2>
+    <p>O POSTAí foi feito para criadores que produzem vídeos fora do celular — por exemplo, em editores no computador — e querem enviar o arquivo pronto para a própria conta do TikTok sem precisar transferir o vídeo para o aparelho. O painel mostra a conta conectada, recebe o vídeo escolhido pelo criador e publica somente depois que ele revisa as opções e toca em <strong>Publicar</strong>.</p>
+    <p>Não é preciso criar uma conta separada no POSTAí: a conexão é feita com a conta do TikTok do próprio criador, na tela oficial de autorização do TikTok.</p>
+  </section>
+
+  <section id="como-funciona">
+    <h2>Como funciona</h2>
+    <ol class="steps">
+      <li><strong>Conecte sua conta.</strong> Acesse a página <a href="post.html">Publicar</a> e conecte a sua conta do TikTok pelo Login Kit, na tela oficial do TikTok. O painel passa a mostrar seu nome de exibição e avatar para você confirmar que é a conta certa.</li>
+      <li><strong>Escolha o vídeo.</strong> Selecione o arquivo de vídeo no seu aparelho e confira a prévia na tela de postagem.</li>
+      <li><strong>Escreva a legenda.</strong> Digite a legenda do vídeo, com hashtags se quiser.</li>
+      <li><strong>Escolha as opções.</strong> Selecione manualmente quem pode assistir (público, amigos ou só você — nenhuma opção vem pré-selecionada), decida se permite comentários, Duet e Stitch e informe se o vídeo tem conteúdo comercial.</li>
+      <li><strong>Publique.</strong> Ao tocar em Publicar, o vídeo é enviado e publicado na sua conta com exatamente as opções que você escolheu. Depois de publicar, o vídeo pode levar alguns minutos para processar e aparecer no seu perfil.</li>
+    </ol>
+  </section>
+
+  <section id="recursos">
+    <h2>Recursos da tela de postagem</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Legenda completa</h3>
+        <p>Escreva a legenda do vídeo, incluindo hashtags, antes de publicar.</p>
+      </div>
+      <div class="card">
+        <h3>Privacidade manual</h3>
+        <p>Você escolhe quem pode assistir a cada vídeo: público, amigos ou só você. Nenhuma privacidade vem marcada por padrão.</p>
+      </div>
+      <div class="card">
+        <h3>Comentários, Duet e Stitch</h3>
+        <p>Comentários, Duet e Stitch começam desligados e só são permitidos se você ligar cada opção.</p>
+      </div>
+      <div class="card">
+        <h3>Conteúdo comercial</h3>
+        <p>Se o vídeo promove você, uma marca, produto ou serviço, você declara isso na tela e indica se é a sua marca ou conteúdo de marca de terceiro, com o rótulo correspondente aplicado ao vídeo.</p>
+      </div>
+      <div class="card">
+        <h3>Conta conectada visível</h3>
+        <p>Nome de exibição e avatar da conta conectada aparecem no painel para você publicar na conta certa.</p>
+      </div>
+      <div class="card">
+        <h3>Nada sem a sua ação</h3>
+        <p>Nenhum vídeo é publicado automaticamente. A publicação só acontece quando você toca em Publicar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="seguranca">
+    <h2>Segurança e controle</h2>
+    <p>A conexão usa o login oficial do TikTok (Login Kit): sua senha do TikTok nunca é digitada no POSTAí. Acessamos apenas o necessário para o painel funcionar — informações básicas do perfil (nome de exibição e avatar) e a permissão de publicação que você concede na tela de autorização.</p>
+    <p>Você pode revogar o acesso a qualquer momento nas configurações do TikTok (Configurações → Segurança → Apps e sites conectados). Ao revogar, os tokens de acesso são invalidados e o POSTAí não consegue mais publicar na sua conta.</p>
+    <p>Detalhes completos estão nos <a href="terms.html">Termos de Serviço</a> e na <a href="privacy.html">Política de Privacidade</a>.</p>
+  </section>
+
+  <section id="perguntas">
+    <h2>Perguntas frequentes</h2>
+    <details>
+      <summary>Preciso criar uma conta no POSTAí?</summary>
+      <p>Não. Você conecta a sua conta do TikTok pelo login oficial e usa o painel com essa conta.</p>
+    </details>
+    <details>
+      <summary>O POSTAí publica vídeos sozinho?</summary>
+      <p>Não. Cada vídeo só é publicado depois que você escolhe o arquivo, revisa legenda, privacidade e interações e toca em Publicar.</p>
+    </details>
+    <details>
+      <summary>Posso publicar um vídeo como privado?</summary>
+      <p>Sim. Na tela de postagem você pode selecionar “Só eu” na privacidade. A única exceção é conteúdo de marca de terceiro, que não pode ser privado.</p>
+    </details>
+    <details>
+      <summary>Meu vídeo promove uma marca. O que eu faço?</summary>
+      <p>Ligue a opção de conteúdo comercial na tela de postagem e indique se você promove a sua marca ou outra marca. O vídeo recebe o rótulo correspondente (“Conteúdo promocional” ou “Parceria paga”).</p>
+    </details>
+    <details>
+      <summary>Como desconecto minha conta?</summary>
+      <p>Nas configurações do TikTok, em Segurança → Apps e sites conectados, revogue o acesso do POSTAí. Isso invalida os tokens de acesso.</p>
+    </details>
+    <details>
+      <summary>Onde leio os Termos e a Privacidade?</summary>
+      <p>Nos <a href="terms.html">Termos de Serviço</a> e na <a href="privacy.html">Política de Privacidade</a>, acessíveis também pelo rodapé desta página.</p>
+    </details>
+  </section>
+
+  <section>
+    <h2>Pronto para publicar?</h2>
+    <p>Conecte sua conta do TikTok e publique seu próximo vídeo pelo painel.</p>
+    <a class="btn" href="post.html">Conectar e publicar</a>
+  </section>
+</main>
+
+<footer>
+  <div class="foot">
+    <img src="icon.png" alt="Ícone do POSTAí">
+    <span><strong>POSTAí</strong> — painel web de publicação para criadores</span>
+    <nav aria-label="Rodapé">
+      <a href="index.html">Início</a>
+      <a href="post.html">Publicar</a>
+      <a href="terms.html">Termos de Serviço</a>
+      <a href="privacy.html">Política de Privacidade</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
